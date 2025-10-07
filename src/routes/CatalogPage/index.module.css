@@ -1,0 +1,283 @@
+.catalog {
+  padding-block: 24px 40px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 16px;
+}
+
+.headerRow {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.title {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+.subtitle {
+  color: #666;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fafafa;
+  margin-bottom: 16px;
+}
+.leftControls,
+.rightControls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.categoryPills {
+  display: flex;
+  gap: 8px;
+}
+.pill {
+  appearance: none;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.pillActive {
+  border-color: #222;
+  background: #222;
+  color: #fff;
+}
+.pill:focus-visible,
+.select:focus-visible,
+.toggle:focus-visible,
+.pageNumber:focus-visible,
+.pageBtn:focus-visible,
+.cartBtn:focus-visible,
+.resetBtn:focus-visible {
+  outline: 2px solid #0057ff;
+  outline-offset: 2px;
+}
+
+.sortGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.label {
+  font-size: 14px;
+  color: #444;
+}
+.sortControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.select {
+  min-width: 160px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+.toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+
+.total {
+  font-weight: 600;
+}
+.pageSize {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.cardLink {
+  display: grid;
+  grid-template-rows: 180px auto;
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardImage {
+  background: #f3f3f3;
+  display: grid;
+  place-items: center;
+}
+.imageStub {
+  width: 90px;
+  height: 60px;
+  border-radius: 8px;
+  border: 1px dashed #bbb;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.cardBody {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+}
+.cardTitle {
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 600;
+  min-height: 2.6em;
+}
+.cardMeta {
+  font-size: 13px;
+  color: #666;
+}
+.cardPriceRow {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.cardPrice {
+  font-size: 18px;
+  font-weight: 700;
+}
+.cartBtn {
+  flex: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #222;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+.cartBtn:hover {
+  opacity: 0.9;
+}
+
+.empty {
+  text-align: center;
+  padding: 48px 16px;
+  border: 1px dashed #ddd;
+  border-radius: 16px;
+  background: #fafafa;
+  margin-top: 16px;
+}
+.emptyIcon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+.emptyTitle {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+.emptyText {
+  color: #666;
+  margin-bottom: 12px;
+}
+.resetBtn {
+  appearance: none;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.pageBtn {
+  min-width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  padding: 0 10px;
+}
+.pageBtn[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.pageList {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pageNumber {
+  min-width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+.pageNumberActive {
+  border-color: #222;
+  background: #222;
+  color: #fff;
+}
+.pageEllipsis {
+  display: inline-block;
+  padding: 0 6px;
+  color: #999;
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 24px;
+  }
+  .controls {
+    gap: 8px;
+  }
+  .leftControls,
+  .rightControls {
+    gap: 12px;
+  }
+  .select {
+    min-width: 140px;
+  }
+  .cardLink {
+    grid-template-rows: 150px auto;
+  }
+}

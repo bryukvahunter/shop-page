@@ -1,0 +1,11 @@
+.button {
+  width: 80px;
+  height: 40px;
+  background-color: rgb(140, 205, 216);
+  border: var(--border);
+  border-radius: var(--border-radius-small);
+}
+
+.button:hover {
+  background-color: aliceblue;
+}

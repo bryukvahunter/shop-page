@@ -1,0 +1,19 @@
+:root {
+  --color-dark: #191a23;
+  --color-light: #ffffff;
+  --color-gray: #f3f3f3;
+  --color-alt-gray: #898989;
+  --color-accent: #baf9f3eb;
+
+  --border: 1px solid white;
+  --border-radius: 14px;
+  --border-radius-small: 7px;
+  --border-radius-large: 45px;
+
+  --shadow: 0 5px 0 0 var(--color-dark);
+
+  --transition-duration: 0.2s;
+
+  --container-width: 1240px;
+  --container-padding-x: 20px;
+}
