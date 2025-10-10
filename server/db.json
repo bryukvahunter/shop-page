@@ -1,0 +1,198 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Пицца Маргарита",
+      "category": "food",
+      "price": 8.5,
+      "image": "https://picsum.photos/seed/food1/400/300",
+      "description": "Классическая пицца с томатами и базиликом"
+    },
+    {
+      "id": 2,
+      "name": "Чизбургер",
+      "category": "food",
+      "price": 6.7,
+      "image": "https://picsum.photos/seed/food2/400/300",
+      "description": "Говяжья котлета с сыром и овощами"
+    },
+    {
+      "id": 3,
+      "name": "Салат Цезарь",
+      "category": "food",
+      "price": 5.0,
+      "image": "https://picsum.photos/seed/food3/400/300",
+      "description": "Свежие листья салата с соусом и курицей"
+    },
+    {
+      "id": 4,
+      "name": "Суши-сет",
+      "category": "food",
+      "price": 14.0,
+      "image": "https://picsum.photos/seed/food4/400/300",
+      "description": "Набор ассорти суши и роллов"
+    },
+    {
+      "id": 5,
+      "name": "Рамен",
+      "category": "food",
+      "price": 7.25,
+      "image": "https://picsum.photos/seed/food5/400/300",
+      "description": "Горячий рамен с бульоном и яйцом"
+    },
+    {
+      "id": 6,
+      "name": "Стейк с гратеном",
+      "category": "food",
+      "price": 18.0,
+      "image": "https://picsum.photos/seed/food6/400/300",
+      "description": "Сочный стейк с картофельным гарниром"
+    },
+    {
+      "id": 7,
+      "name": "Паста Карбонара",
+      "category": "food",
+      "price": 9.5,
+      "image": "https://picsum.photos/seed/food7/400/300",
+      "description": "Классическая паста с беконом и сыром"
+    },
+    {
+      "id": 8,
+      "name": "Овощной бургер",
+      "category": "food",
+      "price": 6.0,
+      "image": "https://picsum.photos/seed/food8/400/300",
+      "description": "Вегетарианский бургер с соусом"
+    },
+
+    {
+      "id": 9,
+      "name": "Футболка Classic",
+      "category": "clothes",
+      "price": 15.0,
+      "image": "https://picsum.photos/seed/clothes1/400/300",
+      "description": "100% хлопковая футболка, повседневная"
+    },
+    {
+      "id": 10,
+      "name": "Джинсы Regular",
+      "category": "clothes",
+      "price": 42.0,
+      "image": "https://picsum.photos/seed/clothes2/400/300",
+      "description": "Комфортные джинсы классического кроя"
+    },
+    {
+      "id": 11,
+      "name": "Куртка зимняя",
+      "category": "clothes",
+      "price": 120.0,
+      "image": "https://picsum.photos/seed/clothes3/400/300",
+      "description": "Тёплая куртка с капюшоном"
+    },
+    {
+      "id": 12,
+      "name": "Худи с капюшоном",
+      "category": "clothes",
+      "price": 55.0,
+      "image": "https://picsum.photos/seed/clothes4/400/300",
+      "description": "Удобное худи для города"
+    },
+    {
+      "id": 13,
+      "name": "Спортивные кроссовки",
+      "category": "clothes",
+      "price": 75.0,
+      "image": "https://picsum.photos/seed/clothes5/400/300",
+      "description": "Кроссовки для бега и прогулок"
+    },
+    {
+      "id": 14,
+      "name": "Платье летнее",
+      "category": "clothes",
+      "price": 39.0,
+      "image": "https://picsum.photos/seed/clothes6/400/300",
+      "description": "Лёгкое платье для тёплой погоды"
+    },
+    {
+      "id": 15,
+      "name": "Рубашка Oxford",
+      "category": "clothes",
+      "price": 28.0,
+      "image": "https://picsum.photos/seed/clothes7/400/300",
+      "description": "Рубашка на пуговицах, стиль smart-casual"
+    },
+    {
+      "id": 16,
+      "name": "Шорты для отдыха",
+      "category": "clothes",
+      "price": 22.0,
+      "image": "https://picsum.photos/seed/clothes8/400/300",
+      "description": "Лёгкие шорты для лета"
+    },
+
+    {
+      "id": 17,
+      "name": "Беспроводные наушники",
+      "category": "electronics",
+      "price": 59.99,
+      "image": "https://picsum.photos/seed/electro1/400/300",
+      "description": "Bluetooth-наушники с шумоподавлением"
+    },
+    {
+      "id": 18,
+      "name": "Смарт-часы X2",
+      "category": "electronics",
+      "price": 199.0,
+      "image": "https://picsum.photos/seed/electro2/400/300",
+      "description": "Часы с монитором здоровья и уведомлениями"
+    },
+    {
+      "id": 19,
+      "name": "USB-C зарядное 30W",
+      "category": "electronics",
+      "price": 19.99,
+      "image": "https://picsum.photos/seed/electro3/400/300",
+      "description": "Быстрое зарядное устройство для смартфонов"
+    },
+    {
+      "id": 20,
+      "name": "Портативная колонка",
+      "category": "electronics",
+      "price": 45.0,
+      "image": "https://picsum.photos/seed/electro4/400/300",
+      "description": "Компактная колонка с хорошим звуком"
+    },
+    {
+      "id": 21,
+      "name": "Внешний SSD 1TB",
+      "category": "electronics",
+      "price": 129.0,
+      "image": "https://picsum.photos/seed/electro5/400/300",
+      "description": "Быстрый портативный накопитель"
+    },
+    {
+      "id": 22,
+      "name": "Веб-камера HD",
+      "category": "electronics",
+      "price": 39.5,
+      "image": "https://picsum.photos/seed/electro6/400/300",
+      "description": "Камера для видеоконференций 1080p"
+    },
+    {
+      "id": 23,
+      "name": "Робот-пылесос",
+      "category": "electronics",
+      "price": 249.0,
+      "image": "https://picsum.photos/seed/electro7/400/300",
+      "description": "Умный пылесос с картографированием"
+    },
+    {
+      "id": 24,
+      "name": "Игровая мышь",
+      "category": "electronics",
+      "price": 49.9,
+      "image": "https://picsum.photos/seed/electro8/400/300",
+      "description": "Мышь с высокой точностью и подсветкой"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
 import "./App.css";
-import Header from "../components/Header";
+import Header from "../shared/ui/header";
 
 function App() {
   return (
