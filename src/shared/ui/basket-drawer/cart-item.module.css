@@ -1,0 +1,32 @@
+.item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+.pic {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.body {
+  flex: 1;
+}
+.title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.price {
+  font-size: 13px;
+  color: #666;
+  margin-top: 6px;
+}
+.remove {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+}

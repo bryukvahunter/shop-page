@@ -1,0 +1,41 @@
+.panelWrapper {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  align-items: center;
+}
+
+.categoryPills {
+  display: flex;
+  gap: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none; /* для ссылки */
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  color: inherit;
+  user-select: none;
+}
+
+.pillActive {
+  border-color: #222;
+  background: #009ea9ad;
+  color: #fff;
+}
+
+.pill:hover {
+  background-color: #009ea94f;
+}
+
+.pill:focus-visible {
+  outline: 2px solid #0057ff;
+  outline-offset: 2px;
+}
